@@ -1,0 +1,17 @@
+{
+  "name": "adc_rnd_hub_with_auth",
+  "version": "1.0.0",
+  "description": "A simple, single-page app that implements the workflow in your field-trip report: **Projects → Sprints → Tasks → Prototypes → Test Runs → Status Report**.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

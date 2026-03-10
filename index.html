@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADC R&D Hub </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <div class="header-left">
+        <h1>ADC R&D Hub</h1>
+        <p>Capture ideas → plan sprints → build prototypes → test → report</p>
+      </div>
+      <div class="header-right" id="authControls">
+        <!-- Filled by app.js -->
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="projects">Projects</button>
+    <button class="tab-btn" data-tab="sprints">Sprints</button>
+    <button class="tab-btn" data-tab="tasks">Tasks</button>
+    <button class="tab-btn" data-tab="prototypes">Prototypes</button>
+    <button class="tab-btn" data-tab="tests">Tests</button>
+    <button class="tab-btn" data-tab="reports">Reports</button>
+  </nav>
+
+  <main>
+    <!-- Projects -->
+    <section id="projects" class="tab-panel active">
+      <div class="panel-header">
+        <h2>Projects</h2>
+        <button id="addProjectBtn" class="primary">+ New Project</button>
+      </div>
+      <div id="projectsList" class="cards"></div>
+    </section>
+
+    <!-- Sprints -->
+    <section id="sprints" class="tab-panel">
+      <div class="panel-header">
+        <h2>Sprints</h2>
+        <button id="addSprintBtn" class="primary">+ New Sprint</button>
+      </div>
+      <div class="filters">
+        <label>Project:
+          <select id="sprintProjectFilter"></select>
+        </label>
+      </div>
+      <div id="sprintsList" class="cards"></div>
+    </section>
+
+    <!-- Tasks -->
+    <section id="tasks" class="tab-panel">
+      <div class="panel-header">
+        <h2>Tasks</h2>
+        <button id="addTaskBtn" class="primary">+ New Task</button>
+      </div>
+      <div class="filters">
+        <label>Sprint:
+          <select id="taskSprintFilter"></select>
+        </label>
+      </div>
+      <div id="tasksList" class="cards"></div>
+    </section>
+
+    <!-- Prototypes -->
+    <section id="prototypes" class="tab-panel">
+      <div class="panel-header">
+        <h2>Prototypes</h2>
+        <button id="addPrototypeBtn" class="primary">+ New Prototype</button>
+      </div>
+      <div class="filters">
+        <label>Project:
+          <select id="prototypeProjectFilter"></select>
+        </label>
+      </div>
+      <div id="prototypesList" class="cards"></div>
+    </section>
+
+    <!-- Tests -->
+    <section id="tests" class="tab-panel">
+      <div class="panel-header">
+        <h2>Test Runs</h2>
+        <button id="addTestBtn" class="primary">+ New Test</button>
+      </div>
+      <div class="filters">
+        <label>Prototype:
+          <select id="testPrototypeFilter"></select>
+        </label>
+      </div>
+      <div id="testsList" class="cards"></div>
+    </section>
+
+    <!-- Reports -->
+    <section id="reports" class="tab-panel">
+      <div class="panel-header">
+        <h2>Project Status Report</h2>
+      </div>
+      <div class="filters">
+        <label>Project:
+          <select id="reportProjectSelect"></select>
+        </label>
+        <button id="generateReportBtn" class="primary">Generate Report</button>
+      </div>
+      <article id="reportOutput" class="report"></article>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">New Item</h3>
+        <button id="closeModal" aria-label="Close">✕</button>
+      </div>
+      <form id="modalForm" class="modal-body"></form>
+    </div>
+  </div>
+
+  <footer>
+    <small>© ADC R&D Hub </small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
